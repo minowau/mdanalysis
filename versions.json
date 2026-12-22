@@ -45,7 +45,7 @@
     "version": "2.10.0",
     "display": "2.10.0",
     "url": "https://docs.mdanalysis.org/2.10.0",
-    "latest": true
+    "latest": false
   },
   {
     "version": "2.10.0-dev0",
@@ -54,9 +54,21 @@
     "latest": false
   },
   {
+    "version": "2.11.0",
+    "display": "2.11.0",
+    "url": "https://docs.mdanalysis.org/2.11.0",
+    "latest": true
+  },
+  {
     "version": "2.11.0-dev0",
     "display": "2.11.0-dev0",
     "url": "https://docs.mdanalysis.org/2.11.0-dev0",
+    "latest": false
+  },
+  {
+    "version": "2.12.0-dev0",
+    "display": "2.12.0-dev0",
+    "url": "https://docs.mdanalysis.org/2.12.0-dev0",
     "latest": false
   },
   {
